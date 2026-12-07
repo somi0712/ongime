@@ -16,7 +16,7 @@
 
 ## 디자인
 
-- UI/UX 시안 (Figma): https://www.figma.com/design/EBCojEUgxffs00hlC9YRJB (모바일 8개 화면: 코스 찾기 3 · AR 메모 3 · 코스 카드 공유 2, 공통 컴포넌트와 색 토큰 포함)
+- UI/UX 시안 (Figma): https://www.figma.com/design/EBCojEUgxffs00hlC9YRJB (모바일 9개 화면: 코스 찾기 3 · AR 메모 4 · 코스 카드 공유 2, 공통 컴포넌트와 색 토큰 포함, 글꼴은 IBM Plex Sans KR·IBM Plex Mono)
 
 ## 문서
 
